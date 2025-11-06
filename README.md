@@ -1,7 +1,7 @@
 
 
 ```markdown
-# SlotBazaar - Casino Games API Platform 🎰
+# SlotBazaar - Casino Games API Platform 🎰!
 
 ![SlotBazaar Banner](https://via.placeholder.com/1200x400.png?text=SlotBazaar+Casino+Games+API+Platform)
 
